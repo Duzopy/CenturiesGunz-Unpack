@@ -1,0 +1,435 @@
+﻿<?xml version="1.0" ?>
+<!--
+	GAMETYPE_DEATHMATCH_SOLO	= 0
+ 	GAMETYPE_DEATHMATCH_TEAM	= 1
+	GAMETYPE_GLADIATOR_SOLO		= 2
+	GAMETYPE_GLADIATOR_TEAM		= 3
+	GAMETYPE_ASSASSINATE		= 4
+	GAMETYPE_TRAINING		= 5
+	GAMETYPE_SURVIVAL		= 6
+	GAMETYPE_QUEST			= 7
+	GAMETYPE_BERSERKER		= 8 
+	GAMETYPE_DEATHMATCH_TEAM2	= 9
+	GAMETYPE_DEATHMATCH_DUEL	= 10
+	GAMETYPE_QUEST_CHALLENGE 	= 12
+	GAMETYPE_CAPTURE_THE_FLAG = 12
+-->
+
+<XML id="channelrule">
+
+	<CHANNELRULE id="0" name="novice">
+		<GAMETYPE id="0" />			<!-- GAMETYPE_DEATHMATCH_SOLO -->
+		<GAMETYPE id="1" />			<!-- GAMETYPE_DEATHMATCH_TEAM -->
+		<GAMETYPE id="9" />			<!-- GAMETYPE_DEATHMATCH_TEAM2 -->
+		<GAMETYPE id="12" />			<!-- CTF -->
+		<GAMETYPE id="2" />			<!-- GAMETYPE_GLADIATOR_SOLO -->
+		<GAMETYPE id="3" />			<!-- GAMETYPE_GLADIATOR_TEAM -->
+		<GAMETYPE id="10" />			<!-- GAMETYPE_DUEL -->
+		<GAMETYPE id="4" />			<!-- GAMETYPE_ASSASSINATE -->
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+
+		<MAP name="RelayMap" />
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<MAP name="Ruin" />
+		<MAP name="Port" />
+		<MAP name="Castle" />
+		<MAP name="Dungeon" />
+		<MAP name="Lost Shrine" />
+		<MAP name="Stairway" />
+		<MAP name="Snow_Town" />
+		<MAP name="Pavilion" />
+	</CHANNELRULE>
+
+
+	<CHANNELRULE id="1" name="newbie">
+		<GAMETYPE id="0" />			<!-- GAMETYPE_DEATHMATCH_SOLO -->
+		<GAMETYPE id="1" />			<!-- GAMETYPE_DEATHMATCH_TEAM -->
+		<GAMETYPE id="9" />			<!-- GAMETYPE_DEATHMATCH_TEAM2 -->
+		<GAMETYPE id="12" />			<!-- CTF -->
+		<GAMETYPE id="2" />			<!-- GAMETYPE_GLADIATOR_SOLO -->
+		<GAMETYPE id="3" />			<!-- GAMETYPE_GLADIATOR_TEAM -->
+		<GAMETYPE id="10" />			<!-- GAMETYPE_DUEL -->
+		<GAMETYPE id="4" />			<!-- GAMETYPE_ASSASSINATE -->
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+
+		<MAP name="RelayMap" />
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<MAP name="Ruin" />
+		<MAP name="Port" />
+		<MAP name="Castle" />
+		<MAP name="Dungeon" />
+		<MAP name="Lost Shrine" />
+		<MAP name="Stairway" />
+		<MAP name="Snow_Town" />
+		<MAP name="Pavilion" />
+	</CHANNELRULE>
+
+
+	<CHANNELRULE id="2" name="rookie">
+		<GAMETYPE id="0" />			<!-- GAMETYPE_DEATHMATCH_SOLO -->
+		<GAMETYPE id="8" />			<!-- GAMETYPE_BERSERKER -->
+		<GAMETYPE id="1" />			<!-- GAMETYPE_DEATHMATCH_TEAM -->
+		<GAMETYPE id="9" />			<!-- GAMETYPE_DEATHMATCH_TEAM2 -->
+		<GAMETYPE id="10" />		<!-- GAMETYPE_DEATHMATCH_DUEL -->
+		<GAMETYPE id="2" />			<!-- GAMETYPE_GLADIATOR_SOLO -->
+		<GAMETYPE id="3" />			<!-- GAMETYPE_GLADIATOR_TEAM -->
+		<GAMETYPE id="4" />			<!-- GAMETYPE_ASSASSINATE -->
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+		<GAMETYPE id="12" />		<!-- GAMETYPE_QUEST_CHALLENGE -->
+
+		<MAP name="RelayMap" />
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="Ruin" />
+		<MAP name="Port" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<!-- MAP name="Snow_Town" / -->
+		<!-- <MAP name="Halloween Town" /> -->
+
+		<MAP name="Hall" />						<!-- Only DUEL -->
+		<MAP name="Catacomb" />			<!-- Only DUEL -->
+		<MAP name="Jail" />						<!-- Only DUEL -->
+		<MAP name="Shower Room" />	<!-- Only DUEL -->
+	</CHANNELRULE>
+
+
+	<CHANNELRULE id="3" name="mastery">
+		<GAMETYPE id="0" />			<!-- GAMETYPE_DEATHMATCH_SOLO -->
+		<GAMETYPE id="8" />			<!-- GAMETYPE_BERSERKER -->
+		<GAMETYPE id="1" />			<!-- GAMETYPE_DEATHMATCH_TEAM -->
+		<GAMETYPE id="9" />			<!-- GAMETYPE_DEATHMATCH_TEAM2 -->
+		<GAMETYPE id="10" />		<!-- GAMETYPE_DEATHMATCH_DUEL -->
+		<GAMETYPE id="2" />			<!-- GAMETYPE_GLADIATOR_SOLO -->
+		<GAMETYPE id="3" />			<!-- GAMETYPE_GLADIATOR_TEAM -->
+		<GAMETYPE id="4" />			<!-- GAMETYPE_ASSASSINATE -->
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+		<GAMETYPE id="12" />		<!-- GAMETYPE_QUEST_CHALLENGE -->
+
+		<MAP name="RelayMap" />
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="Ruin" />
+		<MAP name="Port" />
+		<MAP name="Castle" />
+		<MAP name="Dungeon" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<!-- MAP name="Snow_Town" / -->
+		<!-- <MAP name="Halloween Town" /> -->
+
+		<MAP name="Hall" />			<!-- Only DUEL -->
+		<MAP name="Catacomb" />		<!-- Only DUEL -->
+		<MAP name="Jail" />			<!-- Only DUEL -->
+		<MAP name="Shower Room" />	<!-- Only DUEL -->
+	</CHANNELRULE>
+
+
+	<CHANNELRULE id="4" name="elite">
+		<GAMETYPE id="0" />			<!-- GAMETYPE_DEATHMATCH_SOLO -->
+		<GAMETYPE id="8" />			<!-- GAMETYPE_BERSERKER -->
+		<GAMETYPE id="1" />			<!-- GAMETYPE_DEATHMATCH_TEAM -->
+		<GAMETYPE id="9" />			<!-- GAMETYPE_DEATHMATCH_TEAM2 -->
+		<GAMETYPE id="10" />		<!-- GAMETYPE_DEATHMATCH_DUEL -->
+		<GAMETYPE id="2" />			<!-- GAMETYPE_GLADIATOR_SOLO -->
+		<GAMETYPE id="3" />			<!-- GAMETYPE_GLADIATOR_TEAM -->
+		<GAMETYPE id="4" />			<!-- GAMETYPE_ASSASSINATE -->
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+		<GAMETYPE id="12" />		<!-- GAMETYPE_QUEST_CHALLENGE -->
+
+		<MAP name="RelayMap" />
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="Ruin" />
+		<MAP name="Port" />
+		<MAP name="Castle" />
+		<MAP name="Dungeon" />
+		<MAP name="Lost Shrine" />
+		<MAP name="Stairway" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<MAP name="Old_Mansion" />
+		<MAP name="SkillMapFire" />
+		<MAP name="SkillmapFireV2" />
+		<MAP name="SkillmapFireV3" />
+		<MAP name="Superflip" />
+		<MAP name="Skillmap" />
+		<MAP name="SkillMapV2" />
+		<MAP name="SkillMapV3" />
+		<MAP name="SkillmapV4" />
+		<MAP name="SkillMapV5" />
+		<MAP name="SkillMapV6" />
+		<MAP name="SkillMapV7" />
+		<MAP name="SkillMapV8" />
+		<MAP name="SkillMapV9" />
+		<MAP name="SkillMapV10" />
+		<MAP name="SkillMapV11" />
+		<MAP name="SkillMapV12" />
+		<MAP name="SkillMapV13" />
+		<MAP name="SkillMapV14" />
+		<MAP name="SkillSpeedMap" />
+		<MAP name="Snow_Loutie" />
+		<MAP name="[CHRIS]_TheCouple" />
+		<MAP name="BackSkillMapV1" />		
+		<MAP name="CreationsTrail" />
+		<MAP name="Duy" />
+		<MAP name="ChallengeMapV2" />
+		<MAP name="ChallengeMapV3" />
+		<MAP name="DusapposeRace" />
+		<MAP name="E-BTrailV1" />
+		<MAP name="E-BTrailV2" />
+		<MAP name="E-BTrailV3" />
+		<MAP name="DusteRSkillTrailV1" />
+		<MAP name="DusteRSkillTrail_V2" />
+		<MAP name="DusteRSkillTrail_V3" />
+		<MAP name="Dusterskilltrail_v4" />
+		<MAP name="MasterSkillerV2" />
+		<MAP name="MasterSkillerv3" />
+		<MAP name="MasterskillV1" />
+		<MAP name="MasterSkillV2" />
+		<MAP name="MC_Skills_V1" />
+		<MAP name="MC_Skills_V2" />
+		<MAP name="MC_Skills_V3" />
+		<MAP name="Omega" />
+		<MAP name="OmegaV2" />		
+		<MAP name="SkillDeathMapV2" />
+		<MAP name="SkillDificultMapV2" />	
+		<MAP name="SkillmapBlood" />
+		<MAP name="SkillMapSGV1" />
+		<MAP name="SkillMapSGV2" />
+		<MAP name="SkillMapSGV3" />		
+		<MAP name="SkillmapVirtualV2" />
+		<MAP name="SkillmapXtremV1" />
+		<MAP name="SkillMapXtremV2" />
+		<MAP name="SkillMapXtremV3" />
+		<MAP name="SkillNightMap" />
+		<MAP name="SkillFutureMap" />
+		<MAP name="Star_Race" />	
+		<MAP name="Star_Race-II" />	
+		<MAP name="TrainingSkill" />
+		<MAP name="ZmarTzMapV1" />
+		<MAP name="ZmarTzMapV2" />			
+		<MAP name="GatoSkillTrailv1" />
+		<MAP name="GatoSkillTrailv2" />
+		<MAP name="GatoSkillTrailv3" />
+		<MAP name="GatoSkillTrailv4" />
+		<MAP name="GatoSkillTrailv5" />
+		<MAP name="HellmapV1" />
+		<MAP name="HellmapV2" />
+		<MAP name="HellmapV3" />
+		<MAP name="UltimateSkillTrailV1" />
+		<MAP name="BenjaminTrailV1" />
+		<MAP name="RickySkillV1" />
+		<MAP name="RickySkillV2" />
+		<MAP name="RickySkillV3" />
+		<MAP name="RickySkillV4" />
+		<MAP name="AgilitySkillTrailV1" />
+		<MAP name="AgilitySkillTrailV2" />
+		<MAP name="AgilitySkillTrailV3" />
+		<MAP name="AgilitySkillTrailV4" />
+		<MAP name="AgilitySkillTrailV5" />
+		<MAP name="HighSkillV1" />
+		<MAP name="HighSkillV2" />
+		<MAP name="HighSkillV3" />
+		<MAP name="LightSkillTrailV1" />
+		<MAP name="LightSkillTrailV2" />
+		<MAP name="LightSkillTrailV3" />
+		<MAP name="LightSkillTrailV4" />
+		<MAP name="LightSkillTrailV5" />
+		<MAP name="SkillKrossV1" />
+		<MAP name="SkillKrossV2" />
+		<MAP name="SkillKrossV3" />
+		<MAP name="SkillKrossV4" />
+		<MAP name="SkillKrossV5" />
+		<MAP name="SkillDificultMap" />
+		<MAP name="TITMapV1" />
+		<MAP name="TITMapV2" />
+		<MAP name="TITMapV3" />
+		<MAP name="HeroSkillV1" />
+		<MAP name="HeroSkillV2" />
+		<MAP name="HeroSkillV3" />
+		<MAP name="HeroSkillV4" />
+		<MAP name="HeroSkillV5" />
+		<MAP name="HeroSkillV6" />
+		<MAP name="HeroSkillV7" />
+		<MAP name="HeroSkillV8" />
+		<MAP name="BenjaminSkillTrailV2" />
+		<MAP name="BenjaminSkillTrailV3" />
+		<MAP name="StariceSkillTrailV1" />
+		<MAP name="StariceSkillTrailV2" />
+		<MAP name="StariceSkillTrailV3" />
+		<MAP name="UltraSkillsV1" />
+		<MAP name="UltraSkillsV2" />
+		<MAP name="SkillKing" />
+		<MAP name="SkillKingV2" />
+		<MAP name="SkillKingV3" />
+		<MAP name="GoldenSkillMap" />
+		<MAP name="GoldenSkillMapV2" />
+
+		<MAP name="Hall" />			<!-- Only DUEL -->
+		<MAP name="Catacomb" />		<!-- Only DUEL -->
+		<MAP name="Jail" />			<!-- Only DUEL -->
+		<MAP name="Shower Room" />	<!-- Only DUEL -->
+	</CHANNELRULE>
+
+
+	<CHANNELRULE id="5" name="champion">
+		<GAMETYPE id="0" />			<!-- GAMETYPE_DEATHMATCH_SOLO -->
+		<GAMETYPE id="8" />			<!-- GAMETYPE_BERSERKER -->
+		<GAMETYPE id="1" />			<!-- GAMETYPE_DEATHMATCH_TEAM -->
+		<GAMETYPE id="9" />			<!-- GAMETYPE_DEATHMATCH_TEAM2 -->
+		<GAMETYPE id="10" />		<!-- GAMETYPE_DEATHMATCH_DUEL -->
+		<GAMETYPE id="2" />			<!-- GAMETYPE_GLADIATOR_SOLO -->
+		<GAMETYPE id="3" />			<!-- GAMETYPE_GLADIATOR_TEAM -->
+		<GAMETYPE id="4" />			<!-- GAMETYPE_ASSASSINATE -->
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+		<GAMETYPE id="12" />		<!-- GAMETYPE_QUEST_CHALLENGE -->
+
+		<MAP name="RelayMap" />
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="Ruin" />
+		<MAP name="Port" />
+		<MAP name="Castle" />
+		<MAP name="Dungeon" />
+		<MAP name="Lost Shrine" />
+		<MAP name="Stairway" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<!-- MAP name="Snow_Town" / -->
+		<!-- <MAP name="Halloween Town" /> -->
+
+		<MAP name="Hall" />			<!-- Only DUEL -->
+		<MAP name="Catacomb" />			<!-- Only DUEL -->
+		<MAP name="Jail" />			<!-- Only DUEL -->
+		<MAP name="Shower Room" />	<!-- Only DUEL -->
+	</CHANNELRULE>
+
+
+	<CHANNELRULE id="6" name="quest">
+		<GAMETYPE id="7" />			<!-- GAMETYPE_QUEST -->
+		<GAMETYPE id="6" />			<!-- GAMETYPE_SURVIVAL -->
+
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Dungeon" />
+	</CHANNELRULE>
+	
+	
+	<CHANNELRULE id="7" name="dueltournament">
+		<GAMETYPE id="11" />		<!-- GAMETYPE_DUELTOURNAMENT -->
+		
+		<MAP name="Hall" />			<!-- Only DUEL -->
+		<MAP name="Catacomb" />		<!-- Only DUEL -->
+		<MAP name="Jail" />			<!-- Only DUEL -->
+	</CHANNELRULE>
+
+	<CHANNELRULE id="8" name="classic">
+		<GAMETYPE id="0" />			<!-- GAMETYPE_DEATHMATCH_SOLO -->
+		<GAMETYPE id="8" />			<!-- GAMETYPE_TRAINING -->
+		<GAMETYPE id="1" />			<!-- GAMETYPE_DEATHMATCH_TEAM -->
+		<GAMETYPE id="9" />			<!-- GAMETYPE_DEATHMATCH_TEAM2 -->
+		<GAMETYPE id="2" />			<!-- GAMETYPE_GLADIATOR_SOLO -->
+		<GAMETYPE id="3" />			<!-- GAMETYPE_GLADIATOR_TEAM -->
+		<GAMETYPE id="12" />		<!-- GAMETYPE_CTF -->
+		<GAMETYPE id="10" />		<!-- GAMETYPE_DUEL -->
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+		<GAMETYPE id="7" />			<!-- GAMETYPE_QUEST -->
+		<GAMETYPE id="6" />			<!-- GAMETYPE_SURVIVAL -->
+
+		<MAP name="RelayMap" />
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<MAP name="Ruin" />
+		<MAP name="Port" />
+		<MAP name="Castle" />
+		<MAP name="Dungeon" />
+		<MAP name="Lost Shrine" />
+		<MAP name="Stairway" />
+		<MAP name="Snow_Town" />
+	</CHANNELRULE>
+	
+	<CHANNELRULE id="100" name="set1">
+		<GAMETYPE id="5" />			<!-- GAMETYPE_TRAINING -->
+
+		<MAP name="Mansion" />
+		<MAP name="Prison" />
+		<MAP name="Prison II" />
+		<MAP name="Island" />
+		<MAP name="Garden" />
+		<MAP name="Station" />
+		<MAP name="Battle Arena" />
+		<MAP name="Factory" />
+		<MAP name="Town" />
+		<MAP name="High_Haven" />
+		<MAP name="Citadel" />
+		<MAP name="WeaponShop" />
+		<!-- MAP name="Snow_Town" / -->
+		<!-- <MAP name="Halloween Town" /> -->
+	</CHANNELRULE>
+	
+</XML>
